@@ -4,7 +4,7 @@
 
 **Project:** MarketPulse — AI-Powered B2B Sales & Marketing Intelligence Platform
 
-**Requirements baseline:** Supplied MarketPulse project brief (5 December 2026), with the subsequent SRS (7 December 2026). This repository currently contains no application source. The proposed companion documents `description.md`, `README.md` and `agent.md` are not yet committed here.
+**Requirements baseline:** Supplied MarketPulse project brief (5 December 2026), with the subsequent SRS (7 December 2026). This repository currently contains no application source. The proposed companion documents `description.md` and `agent.md` are not yet committed here.
 
 This document is a design proposal, not a claim that any component exists or works. Approve the design incrementally before implementation. All names below are proposed unless explicitly sourced from the brief.
 
