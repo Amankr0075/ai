@@ -10,7 +10,7 @@ Inspired by account-based marketing (ABM) and go-to-market (GTM) concepts. This 
 ![Stack](https://img.shields.io/badge/stack-MERN-61DAFB)
 ![Architecture](https://img.shields.io/badge/architecture-modular%20monolith-informational)
 
-> **Current status — 8 December 2026:** Planning and architecture documentation. The repository contains `README.md` and [architecture.md](architecture.md). Application source, dependency installation, database configuration, runtime tests and deployment are not yet available.
+> **Current status — 8 December 2026:** Planning and architecture documentation. The repository contains `README.md`, [architecture.md](architecture.md) and [implementation_plan.md](implementation_plan.md). Application source, dependency installation, database configuration, runtime tests and deployment are not yet available.
 
 ## Problem statement
 
@@ -112,7 +112,8 @@ The architecture document includes proposed schemas, relationships, constraints 
 ```text
 ai/
 ├── README.md
-└── architecture.md
+├── architecture.md
+└── implementation_plan.md
 ```
 
 **Proposed application structure (not yet created):**
@@ -155,6 +156,8 @@ The repository is currently documentation-only. Application installation, enviro
 Planned environment requirements: a compatible Node.js runtime, npm, MongoDB (local or Atlas), and Git. Keep credentials in environment variables and provide a sanitized `.env.example` when backend configuration is introduced.
 
 ## Development roadmap and progress
+
+See [implementation_plan.md](implementation_plan.md) for the dependency-ordered backlog, task-level acceptance gates, indicative estimates, test strategy and release checklist. Implementation remains pending approval.
 
 | Phase | Deliverables | Status |
 | --- | --- | --- |
@@ -206,6 +209,7 @@ This repository also demonstrates GitHub integration with ChatGPT for AI-assiste
 | --- | --- |
 | [README.md](README.md) | Current project overview and progress tracking |
 | [architecture.md](architecture.md) | Detailed proposed technical architecture — merged in PR #2 |
+| [implementation_plan.md](implementation_plan.md) | Proposed implementation backlog and verification plan |
 | Project requirements (`description.md`) | Planned repository addition |
 | Engineering rules (`agent.md`) | Planned repository addition |
 | API documentation, Postman collection and setup guide | Pending implementation |
@@ -217,6 +221,7 @@ This repository also demonstrates GitHub integration with ChatGPT for AI-assiste
 | 7 Dec 2026 | Initial repository and GitHub integration README |
 | 8 Dec 2026 | Added MarketPulse architecture through [PR #2](https://github.com/Amankr0075/ai/pull/2) |
 | 8 Dec 2026 | Updated README to document MarketPulse scope, architecture, planned features and verified repository status |
+| 8 Dec 2026 | Added proposed implementation plan with phased delivery and acceptance gates |
 
 **Maintainer:** [Aman Kumar](https://github.com/Amankr0075) · B.Tech Computer Science & Engineering
 
